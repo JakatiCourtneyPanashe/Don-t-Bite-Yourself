@@ -1,0 +1,16 @@
+method,training_seed,best_mean_evaluation_score,best_mean_survival_steps,evaluation_index,training_step,generation
+DQN basic,0,38.65,632.55,9,90000,
+DQN basic,1,38.0,626.65,6,60000,
+DQN basic,2,42.65,666.65,17,170000,
+DQN basic,3,36.95,587.65,18,180000,
+DQN basic,4,36.6,626.7,7,70000,
+DQN free_space,0,104.45,2696.6,5,50000,
+DQN free_space,1,99.65,2631.0,11,110000,
+DQN free_space,2,90.2,2188.55,9,90000,
+DQN free_space,3,100.35,2599.7,10,100000,
+DQN free_space,4,100.6,3073.45,6,60000,
+GA free_space,0,40.75,1629.3,16,2502736,47
+GA free_space,1,12.25,598.3,20,3000000,72
+GA free_space,2,25.1,963.85,19,2852275,60
+GA free_space,3,27.55,1405.9,15,2287089,52
+GA free_space,4,16.9,1205.25,20,3000000,71

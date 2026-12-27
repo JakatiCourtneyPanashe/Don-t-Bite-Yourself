@@ -1,0 +1,10 @@
+numpy>=1.24
+
+[dqn]
+torch>=2.0
+
+[test]
+pytest>=7
+
+[viewer]
+pygame>=2.5

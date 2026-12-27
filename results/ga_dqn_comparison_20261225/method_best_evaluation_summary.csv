@@ -1,0 +1,4 @@
+method,training_seeds,mean_best_evaluation_score,population_sd_best_evaluation_score
+DQN basic,5,38.57,2.1671640454750984
+DQN free_space,5,99.05,4.7314902514958215
+GA free_space,5,24.509999999999998,9.813735272565692

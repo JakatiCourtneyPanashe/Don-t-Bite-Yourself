@@ -1,0 +1,14 @@
+{
+  "sources": {
+    "GA free_space": "results\\ga_free_space",
+    "DQN basic": "results\\dqn_full_cpu_user_20261223",
+    "DQN free_space": "results\\dqn_free_space_full_manual_20261223"
+  },
+  "evaluation_aggregation": "Mean score and mean survival across 20 environment seeds per checkpoint; end reasons counted across those games.",
+  "best_checkpoint_selection": "Maximum checkpoint mean evaluation score per training seed.",
+  "across_seed_standard_deviation": "Population standard deviation (ddof=0) across the five per-seed best checkpoint means.",
+  "training_cap_share": "games_hit_1000_step_cap divided by actual logged training games in the selected generations.",
+  "last10_logged_window": "Last ten generation numbers with at least one logged training game; includes a partial final generation if present.",
+  "last10_complete_window": "Last ten generations present in generations.csv and complete by expected game count.",
+  "training_or_final_test_run": false
+}

@@ -1,0 +1,11 @@
+training_seed,window,generations_included,first_generation,last_generation,training_games,games_hit_1000_step_cap,cap_share,partial_generations_included
+0,last_10_complete_generations,10,42,51,1500,628,0.4186666666666667,0
+0,last_10_logged_generations,10,43,52,1417,621,0.4382498235709245,1
+1,last_10_complete_generations,10,63,72,1500,11,0.007333333333333333,0
+1,last_10_logged_generations,10,64,73,1427,14,0.009810791871058164,1
+2,last_10_complete_generations,10,52,61,1500,356,0.23733333333333334,0
+2,last_10_logged_generations,10,53,62,1470,382,0.2598639455782313,1
+3,last_10_complete_generations,10,52,61,1500,364,0.24266666666666667,0
+3,last_10_logged_generations,10,53,62,1448,343,0.23687845303867403,1
+4,last_10_complete_generations,10,62,71,1500,46,0.030666666666666665,0
+4,last_10_logged_generations,10,63,72,1492,66,0.04423592493297587,1

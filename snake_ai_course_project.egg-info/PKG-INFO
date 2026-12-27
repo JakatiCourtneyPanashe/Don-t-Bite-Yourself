@@ -1,0 +1,12 @@
+Metadata-Version: 2.4
+Name: snake-ai-course-project
+Version: 0.1.0
+Summary: A testable Snake environment and baselines for an AI course project
+Requires-Python: >=3.10
+Requires-Dist: numpy>=1.24
+Provides-Extra: test
+Requires-Dist: pytest>=7; extra == "test"
+Provides-Extra: viewer
+Requires-Dist: pygame>=2.5; extra == "viewer"
+Provides-Extra: dqn
+Requires-Dist: torch>=2.0; extra == "dqn"

@@ -1,0 +1,81 @@
+{
+  "training_seed": 0,
+  "python_seed": 0,
+  "numpy_legacy_seed": 0,
+  "torch_seed": 0,
+  "genetic_rng_seed_sequence": [
+    0,
+    1
+  ],
+  "training_environment_seed_derivation": "SeedSequence([training_seed, generation, game_index, stream]); stream increments to avoid reserved or previously used seeds",
+  "evaluation_seeds": [
+    10000,
+    10001,
+    10002,
+    10003,
+    10004,
+    10005,
+    10006,
+    10007,
+    10008,
+    10009,
+    10010,
+    10011,
+    10012,
+    10013,
+    10014,
+    10015,
+    10016,
+    10017,
+    10018,
+    10019
+  ],
+  "reserved_training_seed_ranges": [
+    [
+      10000,
+      10019
+    ],
+    [
+      20000,
+      20099
+    ]
+  ],
+  "game_config": {
+    "width": 20,
+    "height": 20,
+    "food_reward": 10.0,
+    "death_reward": -10.0,
+    "step_reward": 0.0
+  },
+  "feature_mode": "free_space",
+  "network": {
+    "input_size": 14,
+    "hidden_size": 64,
+    "output_size": 3
+  },
+  "ga": {
+    "population_size": 50,
+    "games_per_individual": 3,
+    "mutation_rate": 0.01,
+    "mutation_sd": 0.1,
+    "elite_count": 2,
+    "tournament_size": 3,
+    "game_step_cap": 1000
+  },
+  "step_budget": 6000000,
+  "generations_requested": null,
+  "evaluation_count": 20,
+  "evaluation_schedule": "20 evenly spaced step targets; run at completed-generation boundaries",
+  "completed_generations": 76,
+  "actual_training_steps": 6000000,
+  "elapsed_seconds": 12901.972884599934,
+  "steps_per_second": 465.04515655599664,
+  "best_fitness": {
+    "mean_score": 29.0,
+    "mean_survival_steps": 1000.0
+  },
+  "best_evaluation": {
+    "mean_score": 41.55,
+    "mean_survival_steps": 1584.0
+  }
+}
